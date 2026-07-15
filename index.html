@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Sistema de Reserva de Vuelos</title>
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <h2 class="text-center my-5 titulo">Reserva de Vuelos - Aerolínea</h2>
+    <div class="container mt-5 p-5">
+        <div id="contenido" class="row">
+            <div class="col-md-6 agregar-reserva">
+                <div class="alerta"></div>
+                <form id="nueva-reserva">
+                    <legend class="mb-4">Datos del Pasajero y Vuelo</legend>
+                    
+                    <div class="form-group row mb-3">
+                        <label class="col-sm-4 col-lg-4 col-form-label">Pasajero:</label>
+                        <div class="col-sm-8 col-lg-8">
+                            <input type="text" id="pasajero" name="pasajero" class="form-control" placeholder="Nombre completo del pasajero">
+                        </div>
+                    </div>
+
+                    <div class="form-group row mb-3">
+                        <label class="col-sm-4 col-lg-4 col-form-label">Origen:</label>
+                        <div class="col-sm-8 col-lg-8">
+                            <input type="text" id="origen" name="origen" class="form-control" placeholder="Ciudad de salida">
+                        </div>
+                    </div>
+
+                    <div class="form-group row mb-3">
+                        <label class="col-sm-4 col-lg-4 col-form-label">Destino:</label>
+                        <div class="col-sm-8 col-lg-8">
+                            <input type="text" id="destino" name="destino" class="form-control" placeholder="Ciudad de llegada">
+                        </div>
+                    </div>
+
+                    <div class="form-group row mb-3">
+                        <label class="col-sm-4 col-lg-4 col-form-label">Teléfono:</label>
+                        <div class="col-sm-8 col-lg-8">
+                            <input type="tel" id="telefono" name="telefono" class="form-control" placeholder="Número de contacto">
+                        </div>
+                    </div>
+
+                    <div class="form-group row mb-3">
+                        <label class="col-sm-4 col-lg-4 col-form-label">Fecha de Vuelo:</label>
+                        <div class="col-sm-8 col-lg-8">
+                            <input type="date" id="fecha" name="fecha" class="form-control">
+                        </div>
+                    </div>
+
+                    <div class="form-group row mb-3">
+                        <label class="col-sm-4 col-lg-4 col-form-label">Hora de Salida:</label>
+                        <div class="col-sm-8 col-lg-8">
+                            <input type="time" id="hora" name="hora" class="form-control">
+                        </div>
+                    </div>
+
+                    <div class="form-group row mb-4">
+                        <label class="col-sm-4 col-lg-4 col-form-label">Notas/Asiento:</label>
+                        <div class="col-sm-8 col-lg-8">
+                            <textarea id="notas" name="notas" class="form-control" placeholder="Preferencia de asiento, equipaje extra, etc."></textarea>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <button type="submit" class="btn btn-primary w-100 d-block">Reservar Vuelo</button>
+                    </div>
+                </form>
+            </div>
+            
+            <div class="col-md-6">
+                <h2 id="administra" class="mb-4">Administra tus Reservas</h2>
+                <ul id="reservas" class="list-group lista-reservas"></ul>
+            </div>
+        </div> <!--.row-->
+    </div><!--.container-->
+
+    <script src="js/citas.js"></script>
+</body>
+</html>
